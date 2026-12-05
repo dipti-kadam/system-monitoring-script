@@ -46,3 +46,22 @@ logs/system_monitor.log
 - System resource monitoring
 - Git and GitHub
 - Logging and automation
+## Sample Output
+
+Monitoring started at: [Date and Time]
+
+SYSTEM MONITORING TOOL
+
+Hostname: ubuntu
+Uptime: up 44 minutes
+
+DISK USAGE
+Disk Usage: 32%
+Disk usage is NORMAL.
+
+MEMORY USAGE
+Memory Usage: 30%
+Memory usage is NORMAL.
+
+The script also displays the top CPU and
+memory-consuming processes.
