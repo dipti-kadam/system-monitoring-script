@@ -48,7 +48,7 @@ logs/system_monitor.log
 - Logging and automation
 ## Sample Output
 
-Monitoring started at: [Date and Time]
+onitoring started at: 2026-12-09 10:30:00
 
 SYSTEM MONITORING TOOL
 
@@ -63,5 +63,21 @@ MEMORY USAGE
 Memory Usage: 30%
 Memory usage is NORMAL.
 
-The script also displays the top CPU and
-memory-consuming processes.
+The script also displays the top CPU and memory-consuming processes.
+
+## Project Structure
+
+```text
+system-monitoring-script/
+│
+├── system_monitor.sh
+├── logs/
+│   └── system_monitor.log
+└── README.md
+```
+
+## Future Improvements
+
+- Add email alerts for high resource usage.
+- Automate monitoring using cron jobs.
+- Improve error handling and logging.
